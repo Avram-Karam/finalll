@@ -1,0 +1,93 @@
+{
+  "siteTitle": "مدرسة بي ثيؤريموس للشمامسة",
+  "categories": [
+    {
+      "id": "additions",
+      "title": "الإضافات",
+      "subtitle": "ألحان عامة وإضافية",
+      "children": [],
+      "hymns": [
+        "trisagion_etribi",
+        "pekthronos",
+        "golgotha",
+        "aripamevi"
+      ]
+    },
+    {
+      "id": "holyweek",
+      "title": "أسبوع الآلام",
+      "icon": "✝",
+      "children": [
+        {
+          "id": "maundy",
+          "title": "خميس العهد",
+          "children": [
+            {
+              "id": "maundy_matins",
+              "title": "باكر خميس العهد",
+              "subtitle": "الألحان الخاصة بباكر",
+              "children": [],
+              "hymns": [
+                "ti_epistoli",
+                "avechinon",
+                "ebraxeon_ton",
+                "fai_etaf_enf"
+              ]
+            },
+            {
+              "id": "maundy_other",
+              "title": "باقي خميس العهد",
+              "subtitle": "ألحان أخرى",
+              "children": [],
+              "hymns": []
+            }
+          ],
+          "hymns": []
+        },
+        {
+          "id": "goodfriday",
+          "title": "الجمعة العظيمة",
+          "children": [
+            {
+              "id": "goodfriday_9th",
+              "title": "الساعة التاسعة",
+              "hymns": [
+                "tishouri",
+                "tai_shouri_pascha"
+              ]
+            },
+            {
+              "id": "goodfriday_11th",
+              "title": "الساعة الحادية عشرة",
+              "hymns": [
+                "pekthronos"
+              ]
+            },
+            {
+              "id": "goodfriday_burial",
+              "title": "قانون الدفنة",
+              "hymns": [
+                "golgotha"
+              ]
+            },
+            {
+              "id": "goodfriday_additions",
+              "title": "إضافات",
+              "hymns": [
+                "trisagion_etribi",
+                "fai_etaf_enf",
+                "aripamevi"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interactive",
+      "title": "كتاب البصخة التفاعلي",
+      "icon": "📖",
+      "href": "interactive.html"
+    }
+  ]
+}
