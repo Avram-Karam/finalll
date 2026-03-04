@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <meta name="theme-color" content="#0f0f12"/>
+  <title>الأقسام</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/img/logo.jpg">
+  <link rel="stylesheet" href="assets/styles.css"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img src="assets/img/logo.jpg" alt="logo">
+        <div class="titles">
+          <div class="site">مدرسة بي ثيؤريموس للشمامسة</div>
+          <div class="page" data-page-title>الأقسام</div>
+        </div>
+      </div>
+      <div class="navbtns">
+        <button class="btn ghost" data-back>رجوع</button>
+        <button class="btn primary" data-home>هوم</button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    
+<div class="card">
+  <div class="sectionTitle" style="margin-top:0">
+    <h2 data-page-title>القسم</h2>
+    <div class="small">اكتب للبحث داخل القسم.</div>
+  </div>
+  <input id="search" class="search" placeholder="ابحث باسم اللحن أو ملاحظة..." />
+</div>
+<div id="grid" class="grid"></div>
+
+    <div class="footer">ملاحظة: التحميل متاح للصور فقط. لا يوجد زر تحميل للنصوص.</div>
+  </main>
+  <script src="assets/app.js"></script>
+  <script>
+    PAGE.pageCategory();
+    if('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js').catch(()=>{});
+    }
+  </script>
+</body>
+</html>

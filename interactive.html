@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <meta name="theme-color" content="#0f0f12"/>
+  <title>كتاب البصخة التفاعلي</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/img/logo.jpg">
+  <link rel="stylesheet" href="assets/styles.css"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img src="assets/img/logo.jpg" alt="logo">
+        <div class="titles">
+          <div class="site">مدرسة بي ثيؤريموس للشمامسة</div>
+          <div class="page" data-page-title>كتاب البصخة التفاعلي</div>
+        </div>
+      </div>
+      <div class="navbtns">
+        <button class="btn ghost" data-back>رجوع</button>
+        <button class="btn primary" data-home>هوم</button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    
+<div class="card">
+  <h1 style="margin-top:0">كتاب البصخة التفاعلي</h1>
+  <p style="color:var(--muted);line-height:1.8;margin:0">
+    الصفحة دي جاهزة كبداية. لو عندك ترتيب صفحات كتاب البصخة (صور/عناوين) ابعته هنا وأنا أركّبه بنفس أسلوب التصفح (سلايدر/بحث/فهرس).
+  </p>
+</div>
+
+    <div class="footer">ملاحظة: التحميل متاح للصور فقط. لا يوجد زر تحميل للنصوص.</div>
+  </main>
+  <script src="assets/app.js"></script>
+  <script>
+    PAGE.pageInteractive();
+    if('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js').catch(()=>{});
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <meta name="theme-color" content="#0f0f12"/>
+  <title>لحن</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/img/logo.jpg">
+  <link rel="stylesheet" href="assets/styles.css"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img src="assets/img/logo.jpg" alt="logo">
+        <div class="titles">
+          <div class="site">مدرسة بي ثيؤريموس للشمامسة</div>
+          <div class="page" data-page-title>لحن</div>
+        </div>
+      </div>
+      <div class="navbtns">
+        <button class="btn ghost" data-back>رجوع</button>
+        <button class="btn primary" data-home>هوم</button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    
+<div class="card">
+  <div class="hymnHeader">
+    <div>
+      <h1 id="title">...</h1>
+      <div id="meta" class="meta"></div>
+    </div>
+  </div>
+
+  <div class="textGrid">
+    <div class="textCol">
+      <h3>عربي</h3>
+      <div id="col_ar"></div>
+    </div>
+    <div class="textCol">
+      <h3>قبطي</h3>
+      <div id="col_cop"></div>
+    </div>
+    <div class="textCol">
+      <h3>قبطي معرب</h3>
+      <div id="col_car"></div>
+    </div>
+  </div>
+
+  <div class="sectionTitle">
+    <h2>صور اللحن</h2>
+    <div class="small">اضغط على أي صورة للمعاينة والتحميل.</div>
+  </div>
+  <div id="gallery" class="gallery"></div>
+</div>
+
+<div id="modal" class="modal">
+  <div class="modalContent">
+    <div class="modalTop">
+      <div class="title" id="modalTitle"></div>
+      <div class="navbtns">
+        <a id="modalDl" class="btn primary" href="#">تحميل الصورة</a>
+        <button class="btn ghost" data-close-modal>إغلاق</button>
+      </div>
+    </div>
+    <div class="modalBody">
+      <img id="modalImg" alt="">
+    </div>
+  </div>
+</div>
+
+    <div class="footer">ملاحظة: التحميل متاح للصور فقط. لا يوجد زر تحميل للنصوص.</div>
+  </main>
+  <script src="assets/app.js"></script>
+  <script>
+    PAGE.pageHymn();
+    if('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js').catch(()=>{});
+    }
+  </script>
+</body>
+</html>

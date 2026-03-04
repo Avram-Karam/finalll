@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <meta name="theme-color" content="#0f0f12"/>
+  <title>الصفحة الرئيسية</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/img/logo.jpg">
+  <link rel="stylesheet" href="assets/styles.css"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img src="assets/img/logo.jpg" alt="logo">
+        <div class="titles">
+          <div class="site">مدرسة بي ثيؤريموس للشمامسة</div>
+          <div class="page" data-page-title>الصفحة الرئيسية</div>
+        </div>
+      </div>
+      <div class="navbtns">
+        <button class="btn ghost" data-back>رجوع</button>
+        <button class="btn primary" data-home>هوم</button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    
+<div class="hero">
+  <div class="card">
+    <h1>مرحباً</h1>
+    <p>هنا هتلاقي ألحان أسبوع الآلام (خميس العهد والجمعة العظيمة) بتقسيمة واضحة، مع عرض النصوص جنب بعض (عربي/قبطي/قبطي معرب) وصور النوتة مع معاينة وتحميل لكل صورة.</p>
+    <div class="searchRow">
+      <div class="small">اختار القسم اللي هتشتغل عليه.</div>
+    </div>
+  </div>
+  <div class="card">
+    <h1>مهم</h1>
+    <p>في أي صفحة هتلاقي فوق زرار <b>رجوع</b> و زرار <b>هوم</b>. <br/>كمان التحميل للصور فقط.</p>
+  </div>
+</div>
+<div class="sectionTitle">
+  <h2>الأقسام</h2>
+  <div class="small">تصميم كنسي (ستايل 3) + حركة سلسة عند المرور.</div>
+</div>
+<div id="grid" class="grid"></div>
+
+    <div class="footer">ملاحظة: التحميل متاح للصور فقط. لا يوجد زر تحميل للنصوص.</div>
+  </main>
+  <script src="assets/app.js"></script>
+  <script>
+    PAGE.pageIndex();
+    if('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js').catch(()=>{});
+    }
+  </script>
+</body>
+</html>
